@@ -38,4 +38,4 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, XGBoost, joblib.
 
 ## Files
 
-* `House_Price_Prediction.ipynb` - full notebook with EDA, preprocessing, feature engineering, modeling, tuning, and conclusion.
+`House_Price_Prediction.ipynb` - full notebook with EDA, preprocessing, feature engineering, modeling, tuning, and conclusion.
