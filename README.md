@@ -15,7 +15,7 @@
 * Removed 2 known outliers from the dataset before doing anything else.
 * Handled missing values properly, columns like `PoolQC` and `FireplaceQu` don't mean "missing data", they mean the house doesn't have that feature, so these were filled with `'None'` instead of the mode.
 * Did EDA to see which features actually relate to price, `OverallQual`, `GrLivArea`, and `Neighborhood` stood out early on.
-* Noticed `SalePrice` was right-skewed and log-transformed it before training, this alone fixed Linear Regression's R² from 0.099 to 0.91.
+* Noticed `SalePrice` was right-skewed and log-transformed it before training, which raised Linear Regression's R² from 0.34 to 0.91 on the same train-test split
 * One-hot encoded categorical columns, taking the feature count from 79 to 259.
 * Trained and compared 4 models: Linear Regression (plus Ridge and Lasso as a check), Random Forest, Gradient Boosting, and XGBoost.
 * Tuned Random Forest and Gradient Boosting using RandomizedSearchCV.
